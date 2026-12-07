@@ -1,25 +1,25 @@
 {
   "name": "Maciek Działo",
-  "title": "Software Engineer",
+  "title": "Senior Software Engineer",
   "location": "Kraków, Poland",
   "github": "https://github.com/mdzialo00",
   "linkedin": "https://www.linkedin.com/in/mdzialo/",
   "cv": "/Maciek-Dzialo-CV-English.pdf",
   "cvDownloadName": "Maciek Działo CV English.pdf",
-  "summary": "Software engineer with 5+ years of experience building scalable web applications with React, Next.js, TypeScript, and Node.js. Currently driving development on My Tesco, an internal platform used by ~1 million employees worldwide, within a micro-frontend architecture. Own end-to-end delivery of complex features, make independent architecture and implementation decisions, and mentor engineers joining the team.",
+  "summary": "Senior Software Engineer with 5+ years of experience building production React, TypeScript, and Node.js applications. At Tesco, deliver employee-facing workflows on My Tesco (~1M users) within a micro-frontend architecture, including BFFs and shared internal libraries. Use agentic AI daily (custom skills and software-factory workflows) across discovery, implementation and review. Mentor new engineers and interview early-career candidates.",
   "experience": [
     {
       "role": "Software engineer",
       "company": "Tesco Technology",
       "period": "12.2023 - Present",
       "highlights": [
-        "Own end-to-end delivery of key parts of the Digital Sickness Absence workflow (Phase 2 & 3) within the absence management domain.",
-        "Design and build complex, production-grade forms and workflows (React Hook Form, Zod) across micro-frontends and API layers (React, TypeScript, Node.js, Express).",
-        "Make independent architecture and API design decisions for the features I own, consulting backend and cross-functional teams where needed.",
-        "Contribute to shared platform libraries and the internal design system, used by ~250 engineers across 20-30 projects.",
-        "Onboard and mentor new engineers joining the team; several are now full members of the organization.",
-        "Support production systems on an on-call rotation (incident handling, Splunk-based debugging)",
-        "Take part in Tesco's discovery centre, interviewing and evaluating early-career candidates for internship and full-time roles."
+        "Delivered the Digital Sickness Absence (DSA, post-sick-leave) review workflow, replacing a paper-based process with a standardised digital one: line managers verify the absence was justified, identify support needed for return to work and handle extensions.",
+        "Build complex, production-grade forms and workflows across micro-frontends and API / BFF layers.",
+        "Built and contributed to Tesco’s internal design system and shared Node.js libraries providing middleware for internal services.",
+        "Make architecture and API design decisions for the features I own, consulting cross-functional teams.",
+        "Use agentic AI daily through Tescode (internal OpenCode fork) and personally with Claude Code. I built custom skills and software-factory workflows covering discovery, implementation, review, and manual verification.",
+        "Onboard and mentor new engineers (several are now full team members) and interview early-career candidates in Tesco's discovery centre.",
+        "Participate in the on-call rotation (incident handling, Splunk-based debugging)"
       ]
     },
     {
@@ -123,5 +123,5 @@
       "period": "2016 - 2020"
     }
   ],
-  "hobbies": ["Volleyball", "video games", "cars", "bootstrapped SaaS business"]
+  "hobbies": ["Volleyball", "video games", "sports cars", "bootstrapped SaaS business"]
 }
